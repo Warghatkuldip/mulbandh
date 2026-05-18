@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मूळ बंध - विवाह सोयरीक</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Mukta:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8621A;
+    --deep-saffron: #C4501A;
+    --gold: #D4A017;
+    --cream: #FDF6E3;
+    --earth: #6B4C2A;
+    --dark-earth: #3D2B1A;
+    --green: #4A7C59;
+    --light-green: #7AAF88;
+    --white: #FFFDF7;
+    --text: #2C1A0E;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Mukta', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ---- HEADER ---- */
+  header {
+    background: var(--dark-earth);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--saffron);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+  }
+
+  .logo-text {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 1.5rem;
+    color: var(--gold);
+    line-height: 1.1;
+  }
+
+  .logo-sub {
+    font-size: 0.65rem;
+    color: #bbb;
+    letter-spacing: 0.08em;
+    font-weight: 300;
+  }
+
+  nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 400;
+    transition: color 0.2s;
+  }
+
+  nav a:hover { color: var(--gold); }
+
+  .btn-register {
+    background: var(--saffron);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 24px;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    transition: background 0.2s !important;
+  }
+
+  .btn-register:hover { background: var(--deep-saffron) !important; }
+
+  /* ---- HERO ---- */
+  .hero {
+    min-height: 92vh;
+    background:
+      linear-gradient(135deg, rgba(61,43,26,0.88) 0%, rgba(74,124,89,0.55) 100%),
+      url('https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1400&q=80') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    position: relative;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background: linear-gradient(to bottom, transparent, var(--cream));
+  }
+
+  .hero-content {
+    max-width: 760px;
+    animation: fadeUp 1s ease both;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: var(--saffron);
+    color: white;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero h1 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    color: white;
+    line-height: 1.25;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.4);
+  }
+
+  .hero h1 span { color: var(--gold); }
+
+  .hero p {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    color: rgba(255,255,255,0.88);
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--saffron);
+    color: white;
+    padding: 14px 36px;
+    border-radius: 32px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 20px rgba(232,98,26,0.5);
+  }
+
+  .btn-primary:hover { background: var(--deep-saffron); transform: translateY(-2px); }
+
+  .btn-outline {
+    background: transparent;
+    color: white;
+    padding: 14px 36px;
+    border-radius: 32px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    border: 2px solid rgba(255,255,255,0.6);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: white; }
+
+  /* ---- STATS ---- */
+  .stats {
+    background: var(--dark-earth);
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+    color: white;
+  }
+
+  .stat-num {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+    color: #bbb;
+    margin-top: 2px;
+  }
+
+  /* ---- SECTION COMMON ---- */
+  section {
+    padding: 5rem 2rem;
+  }
+
+  .section-title {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    color: var(--dark-earth);
+    text-align: center;
+    margin-bottom: 0.6rem;
+  }
+
+  .section-title span { color: var(--saffron); }
+
+  .section-sub {
+    text-align: center;
+    color: #888;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+    font-weight: 300;
+  }
+
+  .divider {
+    width: 60px;
+    height: 3px;
+    background: var(--saffron);
+    margin: 0.8rem auto 2.5rem;
+    border-radius: 2px;
+  }
+
+  /* ---- HOW IT WORKS ---- */
+  .how-bg { background: var(--white); }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .step {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background: var(--cream);
+    border-radius: 16px;
+    border: 1px solid rgba(212,160,23,0.2);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .step:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+
+  .step-num {
+    width: 52px;
+    height: 52px;
+    background: var(--saffron);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin: 0 auto 1rem;
+  }
+
+  .step h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--dark-earth);
+    margin-bottom: 0.5rem;
+  }
+
+  .step p {
+    font-size: 0.9rem;
+    color: #777;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ---- PROFILES ---- */
+  .profiles-section { background: var(--cream); }
+
+  .profiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .profile-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+
+  .profile-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.13); }
+
+  .profile-header {
+    background: linear-gradient(135deg, var(--earth), var(--dark-earth));
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .profile-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--saffron);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    border: 3px solid var(--gold);
+    flex-shrink: 0;
+  }
+
+  .profile-name {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .profile-age {
+    color: var(--gold);
+    font-size: 0.85rem;
+    margin-top: 2px;
+  }
+
+  .profile-body {
+    padding: 1.2rem;
+  }
+
+  .profile-tag {
+    display: inline-block;
+    background: #f0f0f0;
+    color: #555;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    margin: 2px;
+  }
+
+  .profile-tag.green {
+    background: rgba(74,124,89,0.1);
+    color: var(--green);
+  }
+
+  .profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin: 0.8rem 0;
+  }
+
+  .profile-info span {
+    font-size: 0.88rem;
+    color: #666;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .btn-interest {
+    width: 100%;
+    background: var(--saffron);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0.8rem;
+    transition: background 0.2s;
+    font-family: 'Mukta', sans-serif;
+  }
+
+  .btn-interest:hover { background: var(--deep-saffron); }
+
+  /* ---- FEATURES ---- */
+  .features-bg { background: var(--dark-earth); }
+
+  .features-bg .section-title { color: var(--gold); }
+  .features-bg .section-sub { color: #aaa; }
+  .features-bg .divider { background: var(--gold); }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .feature-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(212,160,23,0.2);
+    border-radius: 14px;
+    padding: 1.8rem;
+    text-align: center;
+    transition: background 0.2s;
+  }
+
+  .feature-card:hover { background: rgba(255,255,255,0.09); }
+
+  .feature-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+
+  .feature-card h3 {
+    color: var(--gold);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+  }
+
+  .feature-card p {
+    color: #aaa;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ---- REGISTER SECTION ---- */
+  .register-section {
+    background: linear-gradient(135deg, var(--saffron), var(--earth));
+    text-align: center;
+    padding: 5rem 2rem;
+  }
+
+  .register-section h2 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .register-section p {
+    color: rgba(255,255,255,0.85);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn-white {
+    background: white;
+    color: var(--saffron);
+    padding: 14px 40px;
+    border-radius: 32px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s;
+    font-family: 'Mukta', sans-serif;
+  }
+
+  .btn-white:hover { transform: translateY(-2px); }
+
+  /* ---- MODAL ---- */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 500;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    animation: fadeUp 0.3s ease;
+  }
+
+  .modal h2 {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 1.6rem;
+    color: var(--dark-earth);
+    margin-bottom: 0.3rem;
+  }
+
+  .modal p { color: #888; font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+  .form-group { margin-bottom: 1.2rem; }
+
+  .form-group label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--earth);
+    margin-bottom: 0.4rem;
+  }
+
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-family: 'Mukta', sans-serif;
+    color: var(--text);
+    background: #fafafa;
+    transition: border-color 0.2s;
+    outline: none;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus { border-color: var(--saffron); background: white; }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .modal-btns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .btn-cancel {
+    flex: 1;
+    background: #f0f0f0;
+    color: #555;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-family: 'Mukta', sans-serif;
+  }
+
+  .btn-submit {
+    flex: 2;
+    background: var(--saffron);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 700;
+    font-family: 'Mukta', sans-serif;
+    transition: background 0.2s;
+  }
+
+  .btn-submit:hover { background: var(--deep-saffron); }
+
+  /* ---- FOOTER ---- */
+  footer {
+    background: #1a0e08;
+    color: #aaa;
+    padding: 3rem 2rem 2rem;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Tiro Devanagari Marathi', serif;
+    font-size: 1.8rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 2rem;
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .footer-links a {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    border-top: 1px solid #2a1a10;
+    padding-top: 1.5rem;
+    font-size: 0.8rem;
+    color: #555;
+  }
+
+  /* ---- ANIMATIONS ---- */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---- RESPONSIVE ---- */
+  @media (max-width: 600px) {
+    nav { display: none; }
+    .hero { min-height: 80vh; }
+    .stats { gap: 2rem; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <div class="logo-icon">🌿</div>
+    <div>
+      <div class="logo-text">मूळ बंध</div>
+      <div class="logo-sub">विवाह सोयरीक पोर्टल</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#">मुख्यपृष्ठ</a>
+    <a href="#">जोड्या शोधा</a>
+    <a href="#">यशोगाथा</a>
+    <a href="#">आमच्याबद्दल</a>
+    <a href="#" class="btn-register" onclick="openModal()">नोंदणी करा</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">🌾 मराठी मातीचे विवाह पोर्टल</div>
+    <h1>
+      मुळांशी जोडलेले<br>
+      <span>नाते जुळवूया</span>
+    </h1>
+    <p>
+      पैसा, जमीन किंवा नोकरी नसली तरी चांगला जीवनसाथी मिळू शकतो.<br>
+      मूळ बंध - जिथे माणुसकी हीच पात्रता आहे.
+    </p>
+    <div class="hero-btns">
+      <a href="#" class="btn-primary" onclick="openModal()">मोफत नोंदणी करा</a>
+      <a href="#profiles" class="btn-outline">प्रोफाईल बघा</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">१,२४०+</div>
+    <div class="stat-label">नोंदणीकृत मुले</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">८७५+</div>
+    <div class="stat-label">नोंदणीकृत मुली</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">३४२</div>
+    <div class="stat-label">यशस्वी विवाह</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">१८ जिल्हे</div>
+    <div class="stat-label">महाराष्ट्रभर</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="how-bg">
+  <div class="section-title">कसे काम करते?</div>
+  <div class="divider"></div>
+  <p class="section-sub">फक्त ४ सोप्या पायऱ्या</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">१</div>
+      <h3>मोफत नोंदणी करा</h3>
+      <p>नाव, गाव, वय, शिक्षण - बस एवढ्या माहितीने सुरुवात करा</p>
+    </div>
+    <div class="step">
+      <div class="step-num">२</div>
+      <h3>प्रोफाईल तयार करा</h3>
+      <p>तुमचे गुण, आवड आणि अपेक्षा सांगा. फोटो ऐच्छिक आहे.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">३</div>
+      <h3>जोड्या बघा</h3>
+      <p>जिल्हा, जात, वय यानुसार योग्य जोड्या शोधा</p>
+    </div>
+    <div class="step">
+      <div class="step-num">४</div>
+      <h3>संपर्क करा</h3>
+      <p>आवडलेल्या प्रोफाईलला Interest पाठवा. कुटुंबाशी संपर्क करा.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE PROFILES -->
+<section class="profiles-section" id="profiles">
+  <div class="section-title">काही <span>प्रोफाईल</span> बघा</div>
+  <div class="divider"></div>
+  <p class="section-sub">हे नमुना प्रोफाईल आहेत</p>
+  <div class="profiles-grid">
+
+    <div class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">👨</div>
+        <div>
+          <div class="profile-name">राहुल सोनवणे</div>
+          <div class="profile-age">वय: २७ वर्षे · सोलापूर</div>
+        </div>
+      </div>
+      <div class="profile-body">
+        <div>
+          <span class="profile-tag">माळी</span>
+          <span class="profile-tag green">✓ सत्यापित</span>
+        </div>
+        <div class="profile-info">
+          <span>📚 १२वी उत्तीर्ण</span>
+          <span>💼 शेतमजूर</span>
+          <span>📍 बार्शी तालुका</span>
+          <span>🏠 स्वतःचे घर आहे</span>
+        </div>
+        <button class="btn-interest">💛 Interest पाठवा</button>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">👩</div>
+        <div>
+          <div class="profile-name">प्रिया जाधव</div>
+          <div class="profile-age">वय: २४ वर्षे · नगर</div>
+        </div>
+      </div>
+      <div class="profile-body">
+        <div>
+          <span class="profile-tag">धनगर</span>
+          <span class="profile-tag green">✓ सत्यापित</span>
+        </div>
+        <div class="profile-info">
+          <span>📚 ITI पदवी</span>
+          <span>💼 गृहिणी</span>
+          <span>📍 संगमनेर तालुका</span>
+          <span>👨‍👩‍👧 वडील शेतकरी</span>
+        </div>
+        <button class="btn-interest">💛 Interest पाठवा</button>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">👨</div>
+        <div>
+          <div class="profile-name">संदीप कांबळे</div>
+          <div class="profile-age">वय: ३० वर्षे · लातूर</div>
+        </div>
+      </div>
+      <div class="profile-body">
+        <div>
+          <span class="profile-tag">बौद्ध</span>
+          <span class="profile-tag green">✓ सत्यापित</span>
+        </div>
+        <div class="profile-info">
+          <span>📚 BA उत्तीर्ण</span>
+          <span>💼 ड्रायव्हर (खाजगी)</span>
+          <span>📍 उदगीर तालुका</span>
+          <span>🏠 भाड्याचे घर</span>
+        </div>
+        <button class="btn-interest">💛 Interest पाठवा</button>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">👩</div>
+        <div>
+          <div class="profile-name">सुनीता पाटील</div>
+          <div class="profile-age">वय: २६ वर्षे · जळगाव</div>
+        </div>
+      </div>
+      <div class="profile-body">
+        <div>
+          <span class="profile-tag">माळी OBC</span>
+          <span class="profile-tag green">✓ सत्यापित</span>
+        </div>
+        <div class="profile-info">
+          <span>📚 १०वी उत्तीर्ण</span>
+          <span>💼 आंगणवाडी सेविका</span>
+          <span>📍 पाचोरा तालुका</span>
+          <span>👨‍👩‍👧 २ भाऊ आहेत</span>
+        </div>
+        <button class="btn-interest">💛 Interest पाठवा</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-bg">
+  <div class="section-title">आमची खासियत</div>
+  <div class="divider"></div>
+  <p class="section-sub">इतर साईटपेक्षा वेगळे का आहोत</p>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">💰</div>
+      <h3>१०० % मोफत</h3>
+      <p>नोंदणी, प्रोफाईल बघणे, contact - सर्व काही मोफत. कोणताही लपलेला चार्ज नाही.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌾</div>
+      <h3>जमीन-नोकरीची अट नाही</h3>
+      <p>इथे माणसाची किंमत पाहिली जाते, त्याच्या मालमत्तेची नाही.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>गोपनीयता</h3>
+      <p>Contact माहिती फक्त Interest accept झाल्यावर दिसेल. तुमची माहिती सुरक्षित.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3>मोबाईल फ्रेंडली</h3>
+      <p>Android app लवकरच येत आहे. आत्ता WhatsApp वरही मदत मिळेल.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">✅</div>
+      <h3>Verified प्रोफाईल</h3>
+      <p>Aadhaar/ID verification केलेले प्रोफाईल वेगळे दिसतात - विश्वास वाढतो.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🤝</div>
+      <h3>स्वयंसेवक नेटवर्क</h3>
+      <p>प्रत्येक तालुक्यात आमचे स्वयंसेवक असतात जे जोड्या जुळवण्यात मदत करतात.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="register-section">
+  <h2>आजच नोंदणी करा - मोफत!</h2>
+  <p>फक्त ५ मिनिटात तुमचे प्रोफाईल तयार होईल आणि तुमचा जीवनसाथी शोधणे सुरू होईल.</p>
+  <button class="btn-white" onclick="openModal()">नोंदणी सुरू करा →</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🌿 मूळ बंध</div>
+  <div class="footer-tagline">महाराष्ट्रातील ग्रामीण तरुणांसाठी विवाह पोर्टल</div>
+  <div class="footer-links">
+    <a href="#">आमच्याबद्दल</a>
+    <a href="#">संपर्क करा</a>
+    <a href="#">गोपनीयता धोरण</a>
+    <a href="#">WhatsApp</a>
+  </div>
+  <div class="footer-bottom">
+    © २०२५ मूळ बंध. सर्व हक्क राखीव. | Pune, Maharashtra
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <h2>नोंदणी करा</h2>
+    <p>मूळ बंध वर मोफत प्रोफाईल तयार करा</p>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>पूर्ण नाव *</label>
+        <input type="text" placeholder="उदा: राहुल पाटील">
+      </div>
+      <div class="form-group">
+        <label>वय *</label>
+        <input type="number" placeholder="उदा: 25" min="18" max="50">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>लिंग *</label>
+      <select>
+        <option value="">निवडा</option>
+        <option>मुलगा</option>
+        <option>मुलगी</option>
+      </select>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>जिल्हा *</label>
+        <select>
+          <option value="">निवडा</option>
+          <option>पुणे</option><option>नगर</option><option>सोलापूर</option>
+          <option>नाशिक</option><option>औरंगाबाद</option><option>लातूर</option>
+          <option>नांदेड</option><option>कोल्हापूर</option><option>सांगली</option>
+          <option>जळगाव</option><option>अमरावती</option><option>नागपूर</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>तालुका</label>
+        <input type="text" placeholder="उदा: बार्शी">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>मोबाईल नंबर *</label>
+      <input type="tel" placeholder="10 अंकी नंबर">
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label>शिक्षण</label>
+        <select>
+          <option>५वी ते ७वी</option>
+          <option>८वी ते ९वी</option>
+          <option>१०वी</option>
+          <option>१२वी</option>
+          <option>ITI / Diploma</option>
+          <option>पदवी (BA/BSc/BCom)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>जात / धर्म</label>
+        <input type="text" placeholder="ऐच्छिक">
+      </div>
+    </div>
+
+    <div class="modal-btns">
+      <button class="btn-cancel" onclick="closeModal()">रद्द करा</button>
+      <button class="btn-submit" onclick="submitForm()">नोंदणी करा 🌿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openModal() {
+    document.getElementById('modal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('modal').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function closeModalOutside(e) {
+    if (e.target === document.getElementById('modal')) closeModal();
+  }
+
+  function submitForm() {
+    alert('🌿 नोंदणी यशस्वी झाली!\n\nआमचा प्रतिनिधी लवकरच तुम्हाला WhatsApp वर संपर्क करेल.');
+    closeModal();
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href="#profiles"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.getElementById('profiles').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
