@@ -1,0 +1,14 @@
+{
+  "name": "mulbandh",
+  "version": "1.0.0",
+  "description": "A modern, high-performance web application for marriage matchmaking",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "lint": "echo 'No linter configured for static HTML'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
